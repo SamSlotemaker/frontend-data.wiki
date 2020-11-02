@@ -26,4 +26,50 @@ Ik console log hier heerhugowaard. Ik wil in mijn eigen programma de lat en lon 
 ## Lokaal opslaan
 Voor iedere locatie de api raadplegen is enorm langzaam en ook niet mogelijk, omdat ik met een gratis account geen oneindig aantal requests mag doen. Ik denk er aan om de geo locaties in 1 keer om te zetten naar plaatsnamen, en deze lokaal op te slaan. Zodat ik de geolocatie vervolgens altijd lokaal terug kan zoeken met de bijbehorende plaatsnaam.
 
-Het eerste probleem was het returnen van een promise
+Het eerste probleem was het returnen van een promise. 
+
+```js 
+        function arrayGeoToPlace(array) {
+            const emptyArray = []
+            array.forEach(verkoopPunt => {
+                const latitude = verkoopPunt.location.latitude
+                const longitude = verkoopPunt.location.longitude
+                const placeName = reverseGeo.geoToPlacename(latitude, longitude)
+                console.log(placeName)
+                placeName.then(
+                        data => {
+                            emptyArray.push({
+                                latitude: latitude,
+                                longitude: longitude,
+                                city: data
+                            })
+                            return emptyArray
+                        }
+                    )
+                    .then(data => {
+                        console.log(data)
+                    })
+            })
+        }
+
+```
+Ik probeerde het eerst op deze manier. Maar het was op deze manier niet mogelijk om een array te vullen, omdat er gebruik wordt gemaakt van asynchrone code. Ik heb het uiteindelijk op deze manier opgelost, door een array te vullen met de Promises en deze te resolven met Promise.all
+```js 
+const emptyArray = []
+        arrayTest.forEach(verkoopPunt => {
+            const latitude = verkoopPunt.location.latitude
+            const longitude = verkoopPunt.location.longitude
+            emptyArray.push(reverseGeo.geoToPlacename(latitude, longitude))
+        });
+        Promise.all(emptyArray).then((data) => {
+            const newArray = [];
+            data.forEach((element, index) => {
+                newArray.push({
+                    latitude: arrayTest[index].location.latitude,
+                    longitude: arrayTest[index].location.longitude,
+                    city: element
+                })
+            })
+            console.log(newArray)
+        })
+```
