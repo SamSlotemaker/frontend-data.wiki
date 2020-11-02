@@ -54,22 +54,28 @@ Het eerste probleem was het returnen van een promise.
 
 ```
 Ik probeerde het eerst op deze manier. Maar het was op deze manier niet mogelijk om een array te vullen, omdat er gebruik wordt gemaakt van asynchrone code. Ik heb het uiteindelijk op deze manier opgelost, door een array te vullen met de Promises en deze te resolven met Promise.all
-```js 
-const emptyArray = []
-        arrayTest.forEach(verkoopPunt => {
-            const latitude = verkoopPunt.location.latitude
-            const longitude = verkoopPunt.location.longitude
-            emptyArray.push(reverseGeo.geoToPlacename(latitude, longitude))
-        });
-        Promise.all(emptyArray).then((data) => {
-            const newArray = [];
-            data.forEach((element, index) => {
-                newArray.push({
-                    latitude: arrayTest[index].location.latitude,
-                    longitude: arrayTest[index].location.longitude,
-                    city: element
+```js const arrayTest = [verkoopPuntenArray[0], verkoopPuntenArray[1], verkoopPuntenArray[3]]
+
+        function arrayGeoToPlacename(array) {
+            const promiseArray = []
+            array.forEach(verkoopPunt => {
+                const latitude = verkoopPunt.location.latitude
+                const longitude = verkoopPunt.location.longitude
+                promiseArray.push(reverseGeo.geoToPlacename(latitude, longitude))
+            });
+            Promise.all(promiseArray).then((data) => {
+                const newArray = [];
+                data.forEach((element, index) => {
+                    newArray.push({
+                        latitude: array[index].location.latitude,
+                        longitude: array[index].location.longitude,
+                        city: element
+                    })
                 })
+                console.log(newArray)
             })
-            console.log(newArray)
-        })
+        }
+        arrayGeoToPlacename(arrayTest)
 ```
+
+de array is hier alleen nog steeds enkel beschikbaar binnen de promise.all.then, dus ik wil hem eigenlijk nog iets netter maken
