@@ -22,3 +22,8 @@ getData(reverseGeoURL)
 ```
 Ik krijg een object terug uit de result.json() waar ik vervolgens zelf de plaatsnaam uit ophaal. 
 Ik console log hier heerhugowaard. Ik wil in mijn eigen programma de lat en lon variabele zelf gaan vullen door de locaties van de verschillende plaatsen in nederland. 
+
+## Lokaal opslaan
+Voor iedere locatie de api raadplegen is enorm langzaam en ook niet mogelijk, omdat ik met een gratis account geen oneindig aantal requests mag doen. Ik denk er aan om de geo locaties in 1 keer om te zetten naar plaatsnamen, en deze lokaal op te slaan. Zodat ik de geolocatie vervolgens altijd lokaal terug kan zoeken met de bijbehorende plaatsnaam.
+
+Het eerste probleem was het returnen van een promise
