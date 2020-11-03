@@ -85,3 +85,38 @@ Nu heb ik nog een manier nodig om mijn object op te slaan naar mijn computer, zo
 ## File lokaal opslaan
 Ik heb op stackoverflow een simpele manier gevonden om mijn object op te slaan. Ik maak er simpelweg eerst JSON van, waarna ik een button simuleer waar direct op geklikt wordt en de json download in een lokaal file.
 https://stackoverflow.com/questions/34156282/how-do-i-save-json-to-local-text-file
+
+## Batch ophalen
+
+Ik heb afgelopen 2 dagen gewerkt met een zelfgebouwde constructie, waarbij de API steeds opnieuw geraadpleegd zou moeten worden. Laurens kwam ermee of er geen manier was om een array mee te geven en hij heeft toen een endpoint gevonden die als batch uitgevoerd kan worden. Hierdoor kan ik in 1 request meerdere locaties ophalen.
+https://apidocs.geoapify.com/docs/batch/getting-started/about
+Deze heeft een limiet van 1000 plaatsen per keer, dus ik ga met een limiet en offse op de RDW data werken. 
+
+Ik moest alleerst mijn data zo formatteren zodat de api er mee kon werken:
+```js 
+const nieuweVerkoopArray = verkoopPuntenArray.map((punt, index) => {
+        const object = {
+            id: index,
+            params: {
+                lat: punt.location.latitude,
+                lon: punt.location.longitude
+            }
+        }
+        return object
+    })
+```
+en deze geef ik nu op devolgende manier mee als input: 
+```js
+   var useApiData = {
+        "api": "/v1/geocode/reverse",
+        "params": {
+            "lang": "nl",
+        },
+        "inputs": nieuweVerkoopArray
+    };
+  //call function which returns promise of results 
+   reverseGeo.batchGeo(useApiData).then(data => {
+        console.log(data)
+    })
+```
+Ik heb de code van de API omgebouwd zodat hij de resulaten precies teruggaf zoals ik dat wilde, de volledige code kun je vinden op: PLAATS LINK
