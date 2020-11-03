@@ -86,6 +86,49 @@ Nu heb ik nog een manier nodig om mijn object op te slaan naar mijn computer, zo
 Ik heb op stackoverflow een simpele manier gevonden om mijn object op te slaan. Ik maak er simpelweg eerst JSON van, waarna ik een button simuleer waar direct op geklikt wordt en de json download in een lokaal file.
 https://stackoverflow.com/questions/34156282/how-do-i-save-json-to-local-text-file
 
+
+## Verwijderde manier
+
+```js 
+
+//returns array with promises with geolocation and placename from given array
+export function arrayGeoToPlacename(array) {
+    const promiseArray = []
+    //voer op elk item in de array de API call uit
+    array.forEach(place => {
+        const latitude = place.location.latitude
+        const longitude = place.location.longitude
+        promiseArray.push(geoToPlacename(latitude, longitude))
+    });
+    //return array of promises with place information
+    return Promise.all(promiseArray).then((data) => {
+        const newArray = [];
+        data.forEach((element, index) =>
+            //push object naar array met informatie over plaats
+            {
+                newArray.push({
+                    latitude: array[index].location.latitude,
+                    longitude: array[index].location.longitude,
+                    city: element
+                })
+            })
+        return newArray;
+    })
+}
+
+//returns promise with placename from given geolocation
+export function geoToPlacename(lat, lon) {
+    let reverseGeoURL = 'https://api.geoapify.com/v1/geocode/reverse?lat=' + lat + '&lon=' + lon + '&lang=nl&limit=1&apiKey=3f7178ec150147b68f8f7517b79b7ebe'
+    return getData(reverseGeoURL)
+        .then(result => {
+            return result.json()
+        })
+        .then(data => {
+            const city = data.features[0].properties.city
+            return city
+        })
+}
+```
 ## Batch ophalen
 
 Ik heb afgelopen 2 dagen gewerkt met een zelfgebouwde constructie, waarbij de API steeds opnieuw geraadpleegd zou moeten worden. Laurens kwam ermee of er geen manier was om een array mee te geven en hij heeft toen een endpoint gevonden die als batch uitgevoerd kan worden. Hierdoor kan ik in 1 request meerdere locaties ophalen.
