@@ -163,3 +163,5 @@ en deze geef ik nu op devolgende manier mee als input:
     })
 ```
 Ik heb de code van de API omgebouwd zodat hij de resulaten precies teruggaf zoals ik dat wilde, de volledige code kun je vinden op: PLAATS LINK
+Uiteindelijk ben ik nu overgebleven met 15 .txt bestanden die ik nu ga samenvoegen tot 1 javascript bestand 
+![Imgur](https://imgur.com/5ae27lK.png)
