@@ -78,4 +78,6 @@ Ik probeerde het eerst op deze manier. Maar het was op deze manier niet mogelijk
         arrayGeoToPlacename(arrayTest)
 ```
 
-de array is hier alleen nog steeds enkel beschikbaar binnen de promise.all.then, dus ik wil hem eigenlijk nog iets netter maken
+de array is hier alleen nog steeds enkel beschikbaar binnen de promise.all.then, dus ik wil hem eigenlijk nog iets netter maken. uiteindelijk is het me gelukt door de volledige promise.all functie te returnen, waardoor ik deze in het andere bestanden kan resolven met promise.all
+
+Nu heb ik nog een manier nodig om mijn object op te slaan naar mijn computer, zodat ik de api niet meer hoef raad te plegen.
