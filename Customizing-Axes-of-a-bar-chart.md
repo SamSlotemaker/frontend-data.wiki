@@ -42,3 +42,5 @@ Om de tick strepen aan te passen kun je ```.tickSize()``` gebruiken op de assen.
             .tickSize(-innerWidth)
 ```
 
+## Resultaat
+![Imgur](https://imgur.com/9ngWB6y.pmg)
