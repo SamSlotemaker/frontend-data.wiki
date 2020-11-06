@@ -36,3 +36,7 @@ Ook heb ik de ticks nu bij beide assen toegevoegd omdat dit help met het aflezen
 
 ## resultaat met testArray
 ![Imgur](https://imgur.com/F3j7XQf.png)
+
+Ik wil nu:
+* allereerst de code iets netter / meer herbruikbaar maken.
+* daarna wil ik mijn data gaan formatteren zodat ik de daadwerkelijke data kan gebruiken.
