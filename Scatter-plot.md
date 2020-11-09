@@ -50,3 +50,14 @@ To-do:
 * Gemiddeld vermogen toevoegen per plaats
 * Gemiddelde groei per jaar per gebied (ik denk dat dit het totale aantal toegevoegde automaten wordt, gedeeld door het aantal zelfgekozen jaren)
 * Array van objecten maken met: plaats, gemiddelde groei, gemiddeld vermogen, gemiddelde uurprijs
+
+### gemiddelde uurprijs berekenen per plaats:
+Ik heb met de gemiddelde uurprijs berekenen een soortgelijke functie kunnen gebruiken als die van het tellen van de items in een array. Alleen heb ik deze moeten ombouwen naar een functie die een array aanneemt, waarbij naar het totaal aantal getelde items ook steeds de prijs bij het object werd opgeteld. Hierdoor kon ik uiteindelijk de prijs delen door het totaal aantal keren dat de stad voorkwam. Het was even vervelend en erg goed nadenken maar uiteindelijk is het gelukt.
+LINK NAAR CODE
+
+### gemiddelde groei per jaar berekenen per plaats:
+Dit is iets lastiger, omdat ik nu naar het tellen hoe vaak een stad voorkomt, ook moet bijhouden in welke jaren dit gebeurt. In pseudocode zal het zoiets moeten worden:
+
+* tel aantal keer dat een stad voorkomt (dit is de totale hoeveelheid toegevoegde automaten)
+* kijk naar het vroegte waarin een automaat is toegevoegd, en trek deze af van het laatste jaar (dit is het verschil in jaren)
+* deel aantal toegevoegde automaten door het verschil in jaren (gemiddelde groei per jaar)
