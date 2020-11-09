@@ -40,3 +40,13 @@ Ook heb ik de ticks nu bij beide assen toegevoegd omdat dit help met het aflezen
 Ik wil nu:
 * allereerst de code iets netter / meer herbruikbaar maken.
 * daarna wil ik mijn data gaan formatteren zodat ik de daadwerkelijke data kan gebruiken.
+
+## Transformeren data 
+Ik ga meerdere functies schrijven om de data te transformeren naar het preciece format dat ik nodig heb. Dit was lastiger dan ik gehoopt had.
+To-do:
+* Uurprijs berekenen per automaat
+* Uurprijs tabel combineren met Verkooppunten
+* Gemiddelde uurprijs berekenen per plaats
+* Gemiddeld vermogen toevoegen per plaats
+* Gemiddelde groei per jaar per gebied (ik denk dat dit het totale aantal toegevoegde automaten wordt, gedeeld door het aantal zelfgekozen jaren)
+* Array van objecten maken met: plaats, gemiddelde groei, gemiddeld vermogen, gemiddelde uurprijs
