@@ -61,3 +61,26 @@ Dit is iets lastiger, omdat ik nu naar het tellen hoe vaak een stad voorkomt, oo
 * tel aantal keer dat een stad voorkomt (dit is de totale hoeveelheid toegevoegde automaten)
 * kijk naar het vroegte waarin een automaat is toegevoegd, en trek deze af van het laatste jaar (dit is het verschil in jaren)
 * deel aantal toegevoegde automaten door het verschil in jaren (gemiddelde groei per jaar)
+
+de grootste uitdaging hier was een probleem dat ik had met max en min. Max en Min neemt een array van nummers, maar heeft blijkbaar moeite met daadwerkelijke arrays, hierdoor kreeg ik als waarde vaan NaN. Het probleem heb ik weten op de lossen door de spread operator te gebruiken. Hierdoor kunnen de max en min functies de arrays lezen als losse getallen.
+
+##uiteindelijke chain 
+```js 
+ //vul tariefobjecten met uurprijs
+    fillPricePerHour(tariefDeelArray)
+    //voeg uurprijs toe aan verkooppunten gejoind met areamanagerid
+    joinObjects(tariefDeelArray, verkoopPuntenArray, 'areamanagerid', 'areamanagerid', 'uurPrijs', 'uurPrijs')
+    //voeg steden toe aan rdw locaties
+    fillCities(verkoopPuntenArray, batchData)
+    //gemiddelde uurprijs per stad
+    const averageInCity = calculations.calculateAverageInArrayOfObjects(verkoopPuntenArray, 'uurPrijs')
+    //gemiddelde groei per stad
+    const growthPerCity = calculations.calculateAverageGrowthPerCity(verkoopPuntenArray)
+    //vul verkooppunten met beide gemiddelden
+    fillSellingpointsWithAverages(verkoopPuntenArray, averageInCity, growthPerCity)
+    //filter verkooppunten op benodigde data
+    const scatterPlotData = arrayManipulations.filterArrayThreeColumns(verkoopPuntenArray, 'city', 'gemiddeldeUurPrijs', 'gemiddeldeGroeiPerJaar')
+  ```
+met deze chain kan ik uiteindelijke alle tabellen samenvoegen en vullen met de juiste omgerekende informatie die ik nodig heb voor mijn scatter plot.
+
+de daadwerkelijke functions staan in https://github.com/SamSlotemaker/frontend-data/blob/main/public/script/modules/calculations.js
