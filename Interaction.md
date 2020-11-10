@@ -4,7 +4,7 @@ je kunt in d3 eventlisteners toevoegen doormiddel van: ```   .on('mouseover', mo
 Dit is een soort eventlistener in vinalla JavaScript. MouseOverEvents wordt hier getriddert op een mouse move. Deze voeg je toe op de circles wanneer je deze tekent. 
 
 Mijn mousemove functie heb ik op deze manier vormggegeven: 
-```
+```js
        function mouseOverEvent(d, i) {
             //verwijder alle niet letter en numerieke charachters als id's
             let city = i.city;
