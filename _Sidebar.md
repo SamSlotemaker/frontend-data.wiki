@@ -19,4 +19,4 @@
 * [**Line Chart**](https://github.com/SamSlotemaker/frontend-data/wiki/Line-chart)
 * [**Scatter plot**](https://github.com/SamSlotemaker/frontend-data/wiki/Scatter-plot)
 * [**Customizing Axis**](https://github.com/SamSlotemaker/frontend-data/wiki/Customizing-Axes-of-a-bar-chart)
-*[**Interaction**](https://github.com/SamSlotemaker/frontend-data/wiki/Interaction)
+* [**Interaction**](https://github.com/SamSlotemaker/frontend-data/wiki/Interaction)
