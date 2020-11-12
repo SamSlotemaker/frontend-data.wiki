@@ -50,3 +50,4 @@ Ik heb een format nodig waarbij ik een array van objecten heb, met als propertie
 ```
 
 Gedetailleerder proces vind je op https://github.com/SamSlotemaker/frontend-data/wiki/Scatter-plot
+De code vind je in mijn modules, met in het bijzonder: https://github.com/SamSlotemaker/frontend-data/blob/main/public/script/modules/formatData.js
