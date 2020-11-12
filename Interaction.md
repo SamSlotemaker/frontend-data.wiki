@@ -27,6 +27,12 @@ Ook voeg ik een id toe, bestaande uit de plaatsnaam, deze is namelijk altijd uni
 ### geen spaties in id's 
 Ik had in het begin problemen met dat de id's niet altijd verwijderd werden bij de mouseOut, en na het zoeken van een verband leek het aan de plaatsnamen met spaties te liggen. Spaties zijn blijkbaar niet valide in html id's, dus doormiddel van ```  let id = city.replace(/[\W_]+/g, "");``` verwijder ik nu eerst de spaties voordat ik het id gebruik. 
 
+### Meer informatie onder elkaar
+Om meer informatie toe te voegen had ik enters nodig. Ik kon geen goed voorbeeld vinden om enters toe te voegen aan het text element, dus heb ik simpelweg meerdere text elementen toegevoegd, met oplopende Y attributes, zodat deze onder elkaar komen. Ook heb ik deze meerdere id's gegeven die ik later weer kon verwijderen. Deze heb ik in functies gestopt zodat ik in de hover callbacks enkel deze 2 regels nodig heb: 
+```addHoverLabels(d, i, id)```
+```removeHoverLabels(d, id)```
+
+
 ## Zoomen
 Voorbeeld gebruikt: https://bl.ocks.org/aleereza/d2be3d62a09360a770b79f4e5527eea8
 
