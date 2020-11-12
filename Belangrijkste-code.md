@@ -41,6 +41,8 @@ https://github.com/SamSlotemaker/functional-programming/blob/d0305a1ff1dffa78417
 ```
 
 ## Update pattern
+Update pattern zit in de functie `` selectionChangedY()```
+Deze wordt altijd 1 keer aangeroepen bij het laden van het bestand.
 
 ```js 
 //this is the form element, zet naar standaard wanneer er geen change is uitgevoerd (eerste keer)
@@ -65,3 +67,6 @@ points = points.enter().append('circle')
 //exit selection
 points.exit().remove()
 ```
+
+Vervolgens wordt de functie uitgevoerd wanneer het input formulier een verandering ondergaat ```.on('change', selectionChangedY)```
+Op deze verandering kent this.value de value van de gekozen select, waardoor yVar verandert en de punten hiermee opnieuw gerendered kunnen worden. In dit geval veranderd alleen het CY coordinaat.
