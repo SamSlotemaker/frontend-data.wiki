@@ -9,8 +9,7 @@ sellingpointdesc: "Parkeerterrein Didamsestraat",
 location: {latitude: "51.928164446", longitude: "6.078784008"}
 sellingpointdesc: "Parkeerterrein Didamsestraat",
 sellingpointid: "8711",
-startdatesellingpoint: "20180604",
-uurPrijs: 0.}
+startdatesellingpoint: "20180604"}
 ```
 
 ### Tabel met prijsinformatie van gebieden
@@ -24,7 +23,7 @@ farecalculationcode: "BEZVGBZ",
 startdatefarepart: "20161101",
 startdurationfarepart: "0",
 stepsizefarepart: "4",
-uurPrijs: 0}
+}
 ```
 
 ### plaatsnaam bij geodata
@@ -49,3 +48,5 @@ Ik heb een format nodig waarbij ik een array van objecten heb, met als propertie
 ```js
 {city: "Zevenaar", gemiddeldeUurPrijs: 0.9000000000000002, gemiddeldeGroeiPerJaar: 16, vermogen: 34.8}
 ```
+
+Gedetailleerder proces vind je op https://github.com/SamSlotemaker/frontend-data/wiki/Scatter-plot
