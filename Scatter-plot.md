@@ -64,7 +64,7 @@ Dit is iets lastiger, omdat ik nu naar het tellen hoe vaak een stad voorkomt, oo
 
 de grootste uitdaging hier was een probleem dat ik had met max en min. Max en Min neemt een array van nummers, maar heeft blijkbaar moeite met daadwerkelijke arrays, hierdoor kreeg ik als waarde vaan NaN. Het probleem heb ik weten op de lossen door de spread operator te gebruiken. Hierdoor kunnen de max en min functies de arrays lezen als losse getallen.
 
-##uiteindelijke chain 
+## uiteindelijke chain 
 ```js 
  //vul tariefobjecten met uurprijs
     fillPricePerHour(tariefDeelArray)
