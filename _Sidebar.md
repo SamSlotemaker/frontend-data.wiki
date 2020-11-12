@@ -1,6 +1,6 @@
 ## 📄 Documentation
 * [**Functional programming**](https://github.com/SamSlotemaker/frontend-data/wiki/Functional-programming)
-* [**Code documentation**](https://github.com/SamSlotemaker/frontend-data/wiki/Code-documentation)
+* [**Data transformation**](https://github.com/SamSlotemaker/frontend-data/wiki/Data-transformation)
 
 ## ✏️ [Concept](https://github.com/SamSlotemaker/frontend-data/wiki/4.1-Concept)
 * [**Debrief**](https://github.com/SamSlotemaker/frontend-data/wiki/1.-Debrief)
