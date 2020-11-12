@@ -12,7 +12,7 @@
 * [**Oefenen met opschonen data**](https://github.com/SamSlotemaker/frontend-data/wiki/3.-Oefenen-met-opschonen-van-data)
 * [**Data ophalen uit API**](https://github.com/SamSlotemaker/frontend-data/wiki/5.-Data-ophalen-uit-API)
 * [**Items in array tellen**](https://github.com/SamSlotemaker/frontend-data/wiki/5.3.-Alle-items-in-een-array-tellen)
-* [**Geodata omzetten naar plaatsnamen**](https://github.com/SamSlotemaker/frontend-data/wiki/5.2.-Geodata-omzetten-naar-plaatsnamen)
+* [**Geodata omzetten naar plaatsnamen**](https://github.com/SamSlotemaker/frontend-data/wiki/Geodata-omzetten-naar-plaatsnamen)
 
 ## :bar_chart: D3
 * [**D3 begin**](https://github.com/SamSlotemaker/frontend-data/wiki/D3.js-begin---Bar-Chart)
